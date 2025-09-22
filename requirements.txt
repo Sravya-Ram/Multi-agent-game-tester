@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+requests
+streamlit
+pydantic
+python-multipart
+rich
+# Optional (recommended for real browser automation)
+playwright>=1.35.0
+langchain>=0.0.200

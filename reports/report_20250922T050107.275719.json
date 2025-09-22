@@ -1,0 +1,963 @@
+{
+  "summary": {
+    "generated": "2025-09-22T05:01:07.275719Z",
+    "target_url": "https://play.ezygamers.com/",
+    "total_candidates": 20,
+    "executed": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "candidates": [
+    {
+      "id": "tc_9",
+      "name": "Number puzzle test 9",
+      "description": "Auto-generated test 9 for https://play.ezygamers.com/",
+      "score": 0.93,
+      "steps": [
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-0",
+          "value": 6
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        }
+      ]
+    },
+    {
+      "id": "tc_16",
+      "name": "Number puzzle test 16",
+      "description": "Auto-generated test 16 for https://play.ezygamers.com/",
+      "score": 0.904,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-3-0",
+          "value": 7
+        }
+      ]
+    },
+    {
+      "id": "tc_13",
+      "name": "Number puzzle test 13",
+      "description": "Auto-generated test 13 for https://play.ezygamers.com/",
+      "score": 0.892,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-1",
+          "value": 4
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-0",
+          "value": 9
+        },
+        {
+          "action": "input",
+          "selector": ".cell-2-0",
+          "value": 7
+        },
+        {
+          "action": "input",
+          "selector": ".cell-4-0",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "tc_14",
+      "name": "Number puzzle test 14",
+      "description": "Auto-generated test 14 for https://play.ezygamers.com/",
+      "score": 0.833,
+      "steps": [
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-2-2",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "tc_6",
+      "name": "Number puzzle test 6",
+      "description": "Auto-generated test 6 for https://play.ezygamers.com/",
+      "score": 0.791,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-0-1"
+        }
+      ]
+    },
+    {
+      "id": "tc_12",
+      "name": "Number puzzle test 12",
+      "description": "Auto-generated test 12 for https://play.ezygamers.com/",
+      "score": 0.78,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-3-0",
+          "value": 6
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        }
+      ]
+    },
+    {
+      "id": "tc_11",
+      "name": "Number puzzle test 11",
+      "description": "Auto-generated test 11 for https://play.ezygamers.com/",
+      "score": 0.772,
+      "steps": [
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-4",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "tc_4",
+      "name": "Number puzzle test 4",
+      "description": "Auto-generated test 4 for https://play.ezygamers.com/",
+      "score": 0.724,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-3-3"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-0-0",
+          "value": 1
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        }
+      ]
+    },
+    {
+      "id": "tc_1",
+      "name": "Number puzzle test 1",
+      "description": "Auto-generated test 1 for https://play.ezygamers.com/",
+      "score": 0.679,
+      "steps": [
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-2-0"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        }
+      ]
+    },
+    {
+      "id": "tc_5",
+      "name": "Number puzzle test 5",
+      "description": "Auto-generated test 5 for https://play.ezygamers.com/",
+      "score": 0.677,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-3-1"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-1-0"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        }
+      ]
+    },
+    {
+      "id": "tc_15",
+      "name": "Number puzzle test 15",
+      "description": "Auto-generated test 15 for https://play.ezygamers.com/",
+      "score": 0.675,
+      "steps": [
+        {
+          "action": "click",
+          "selector": ".cell-4-0"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-0",
+          "value": 1
+        },
+        {
+          "action": "input",
+          "selector": ".cell-2-1",
+          "value": 2
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        }
+      ]
+    },
+    {
+      "id": "tc_7",
+      "name": "Number puzzle test 7",
+      "description": "Auto-generated test 7 for https://play.ezygamers.com/",
+      "score": 0.647,
+      "steps": [
+        {
+          "action": "input",
+          "selector": ".cell-3-0",
+          "value": 2
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-2-4"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-4-1"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-0-3"
+        }
+      ]
+    },
+    {
+      "id": "tc_8",
+      "name": "Number puzzle test 8",
+      "description": "Auto-generated test 8 for https://play.ezygamers.com/",
+      "score": 0.636,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-0",
+          "value": 2
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-4",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "tc_19",
+      "name": "Number puzzle test 19",
+      "description": "Auto-generated test 19 for https://play.ezygamers.com/",
+      "score": 0.605,
+      "steps": [
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-4-1"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        }
+      ]
+    },
+    {
+      "id": "tc_20",
+      "name": "Number puzzle test 20",
+      "description": "Auto-generated test 20 for https://play.ezygamers.com/",
+      "score": 0.588,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-2-4"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-0-3",
+          "value": 7
+        },
+        {
+          "action": "click",
+          "selector": ".cell-0-1"
+        }
+      ]
+    },
+    {
+      "id": "tc_17",
+      "name": "Number puzzle test 17",
+      "description": "Auto-generated test 17 for https://play.ezygamers.com/",
+      "score": 0.549,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-4-2",
+          "value": 2
+        },
+        {
+          "action": "click",
+          "selector": ".cell-1-3"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        }
+      ]
+    },
+    {
+      "id": "tc_18",
+      "name": "Number puzzle test 18",
+      "description": "Auto-generated test 18 for https://play.ezygamers.com/",
+      "score": 0.516,
+      "steps": [
+        {
+          "action": "click",
+          "selector": ".cell-3-2"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-3",
+          "value": 8
+        },
+        {
+          "action": "input",
+          "selector": ".cell-3-2",
+          "value": 8
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        }
+      ]
+    },
+    {
+      "id": "tc_3",
+      "name": "Number puzzle test 3",
+      "description": "Auto-generated test 3 for https://play.ezygamers.com/",
+      "score": 0.439,
+      "steps": [
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-2-4",
+          "value": 8
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        }
+      ]
+    },
+    {
+      "id": "tc_2",
+      "name": "Number puzzle test 2",
+      "description": "Auto-generated test 2 for https://play.ezygamers.com/",
+      "score": 0.421,
+      "steps": [
+        {
+          "action": "click",
+          "selector": ".cell-0-2"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-2-2",
+          "value": 4
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        }
+      ]
+    },
+    {
+      "id": "tc_10",
+      "name": "Number puzzle test 10",
+      "description": "Auto-generated test 10 for https://play.ezygamers.com/",
+      "score": 0.409,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        }
+      ]
+    }
+  ],
+  "selected": [
+    {
+      "id": "tc_9",
+      "name": "Number puzzle test 9",
+      "description": "Auto-generated test 9 for https://play.ezygamers.com/",
+      "score": 0.93,
+      "steps": [
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-0",
+          "value": 6
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        }
+      ]
+    },
+    {
+      "id": "tc_16",
+      "name": "Number puzzle test 16",
+      "description": "Auto-generated test 16 for https://play.ezygamers.com/",
+      "score": 0.904,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-3-0",
+          "value": 7
+        }
+      ]
+    },
+    {
+      "id": "tc_13",
+      "name": "Number puzzle test 13",
+      "description": "Auto-generated test 13 for https://play.ezygamers.com/",
+      "score": 0.892,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-1",
+          "value": 4
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-0",
+          "value": 9
+        },
+        {
+          "action": "input",
+          "selector": ".cell-2-0",
+          "value": 7
+        },
+        {
+          "action": "input",
+          "selector": ".cell-4-0",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "tc_14",
+      "name": "Number puzzle test 14",
+      "description": "Auto-generated test 14 for https://play.ezygamers.com/",
+      "score": 0.833,
+      "steps": [
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-2-2",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "tc_6",
+      "name": "Number puzzle test 6",
+      "description": "Auto-generated test 6 for https://play.ezygamers.com/",
+      "score": 0.791,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-0-1"
+        }
+      ]
+    },
+    {
+      "id": "tc_12",
+      "name": "Number puzzle test 12",
+      "description": "Auto-generated test 12 for https://play.ezygamers.com/",
+      "score": 0.78,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-3-0",
+          "value": 6
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        }
+      ]
+    },
+    {
+      "id": "tc_11",
+      "name": "Number puzzle test 11",
+      "description": "Auto-generated test 11 for https://play.ezygamers.com/",
+      "score": 0.772,
+      "steps": [
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-1-4",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "tc_4",
+      "name": "Number puzzle test 4",
+      "description": "Auto-generated test 4 for https://play.ezygamers.com/",
+      "score": 0.724,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-3-3"
+        },
+        {
+          "action": "input",
+          "selector": ".cell-0-0",
+          "value": 1
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        }
+      ]
+    },
+    {
+      "id": "tc_1",
+      "name": "Number puzzle test 1",
+      "description": "Auto-generated test 1 for https://play.ezygamers.com/",
+      "score": 0.679,
+      "steps": [
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-2-0"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        },
+        {
+          "action": "action",
+          "name": "press_reset"
+        }
+      ]
+    },
+    {
+      "id": "tc_5",
+      "name": "Number puzzle test 5",
+      "description": "Auto-generated test 5 for https://play.ezygamers.com/",
+      "score": 0.677,
+      "steps": [
+        {
+          "action": "action",
+          "name": "press_submit"
+        },
+        {
+          "action": "action",
+          "name": "hover_hint"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-3-1"
+        },
+        {
+          "action": "click",
+          "selector": ".cell-1-0"
+        },
+        {
+          "action": "action",
+          "name": "press_submit"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "tc_9",
+      "name": "Number puzzle test 9",
+      "status": "passed",
+      "start_time": null,
+      "end_time": null,
+      "logs": [
+        "Simulated run for tc_9",
+        "Steps executed: 6"
+      ],
+      "artifacts": [
+        "C:\\Users\\sravy\\OneDrive\\Desktop\\multi_agent_game_tester\\backend\\..\\artifacts\\tc_9_html.txt"
+      ]
+    },
+    {
+      "id": "tc_16",
+      "name": "Number puzzle test 16",
+      "status": "passed",
+      "start_time": null,
+      "end_time": null,
+      "logs": [
+        "Simulated run for tc_16",
+        "Steps executed: 5"
+      ],
+      "artifacts": [
+        "C:\\Users\\sravy\\OneDrive\\Desktop\\multi_agent_game_tester\\backend\\..\\artifacts\\tc_16_html.txt"
+      ]
+    },
+    {
+      "id": "tc_13",
+      "name": "Number puzzle test 13",
+      "status": "passed",
+      "start_time": null,
+      "end_time": null,
+      "logs": [
+        "Simulated run for tc_13",
+        "Steps executed: 5"
+      ],
+      "artifacts": [
+        "C:\\Users\\sravy\\OneDrive\\Desktop\\multi_agent_game_tester\\backend\\..\\artifacts\\tc_13_html.txt"
+      ]
+    },
+    {
+      "id": "tc_14",
+      "name": "Number puzzle test 14",
+      "status": "passed",
+      "start_time": null,
+      "end_time": null,
+      "logs": [
+        "Simulated run for tc_14",
+        "Steps executed: 3"
+      ],
+      "artifacts": [
+        "C:\\Users\\sravy\\OneDrive\\Desktop\\multi_agent_game_tester\\backend\\..\\artifacts\\tc_14_html.txt"
+      ]
+    },
+    {
+      "id": "tc_6",
+      "name": "Number puzzle test 6",
+      "status": "passed",
+      "start_time": null,
+      "end_time": null,
+      "logs": [
+        "Simulated run for tc_6",
+        "Steps executed: 3"
+      ],
+      "artifacts": [
+        "C:\\Users\\sravy\\OneDrive\\Desktop\\multi_agent_game_tester\\backend\\..\\artifacts\\tc_6_html.txt"
+      ]
+    },
+    {
+      "id": "tc_12",
+      "name": "Number puzzle test 12",
+      "status": "passed",
+      "start_time": null,
+      "end_time": null,
+      "logs": [
+        "Simulated run for tc_12",
+        "Steps executed: 6"
+      ],
+      "artifacts": [
+        "C:\\Users\\sravy\\OneDrive\\Desktop\\multi_agent_game_tester\\backend\\..\\artifacts\\tc_12_html.txt"
+      ]
+    },
+    {
+      "id": "tc_11",
+      "name": "Number puzzle test 11",
+      "status": "passed",
+      "start_time": null,
+      "end_time": null,
+      "logs": [
+        "Simulated run for tc_11",
+        "Steps executed: 6"
+      ],
+      "artifacts": [
+        "C:\\Users\\sravy\\OneDrive\\Desktop\\multi_agent_game_tester\\backend\\..\\artifacts\\tc_11_html.txt"
+      ]
+    },
+    {
+      "id": "tc_4",
+      "name": "Number puzzle test 4",
+      "status": "passed",
+      "start_time": null,
+      "end_time": null,
+      "logs": [
+        "Simulated run for tc_4",
+        "Steps executed: 4"
+      ],
+      "artifacts": [
+        "C:\\Users\\sravy\\OneDrive\\Desktop\\multi_agent_game_tester\\backend\\..\\artifacts\\tc_4_html.txt"
+      ]
+    },
+    {
+      "id": "tc_1",
+      "name": "Number puzzle test 1",
+      "status": "passed",
+      "start_time": null,
+      "end_time": null,
+      "logs": [
+        "Simulated run for tc_1",
+        "Steps executed: 4"
+      ],
+      "artifacts": [
+        "C:\\Users\\sravy\\OneDrive\\Desktop\\multi_agent_game_tester\\backend\\..\\artifacts\\tc_1_html.txt"
+      ]
+    },
+    {
+      "id": "tc_5",
+      "name": "Number puzzle test 5",
+      "status": "passed",
+      "start_time": null,
+      "end_time": null,
+      "logs": [
+        "Simulated run for tc_5",
+        "Steps executed: 5"
+      ],
+      "artifacts": [
+        "C:\\Users\\sravy\\OneDrive\\Desktop\\multi_agent_game_tester\\backend\\..\\artifacts\\tc_5_html.txt"
+      ]
+    }
+  ]
+}

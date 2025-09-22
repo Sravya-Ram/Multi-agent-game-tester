@@ -1,0 +1,3 @@
+<html><body><h3>Snapshot for tc_14 — Number puzzle test 14</h3>
+<pre>{'id': 'tc_14', 'name': 'Number puzzle test 14', 'description': 'Auto-generated test 14 for https://play.ezygamers.com/', 'score': 0.833, 'steps': [{'action': 'action', 'name': 'hover_hint'}, {'action': 'action', 'name': 'hover_hint'}, {'action': 'input', 'selector': '.cell-2-2', 'value': 5}]}</pre>
+</body></html>

@@ -1,0 +1,91 @@
+{
+  "summary": {
+    "generated": "2025-09-22T00:00:00Z",
+    "total_candidates": 20,
+    "executed": 10,
+    "passed": 8,
+    "failed": 2
+  },
+  "tests": [
+    {
+      "id": "tc_1",
+      "name": "Candidate 1",
+      "result": "passed",
+      "artifacts": [
+        "artifact_1.png"
+      ]
+    },
+    {
+      "id": "tc_2",
+      "name": "Candidate 2",
+      "result": "passed",
+      "artifacts": [
+        "artifact_1.png"
+      ]
+    },
+    {
+      "id": "tc_3",
+      "name": "Candidate 3",
+      "result": "passed",
+      "artifacts": [
+        "artifact_1.png"
+      ]
+    },
+    {
+      "id": "tc_4",
+      "name": "Candidate 4",
+      "result": "passed",
+      "artifacts": [
+        "artifact_1.png"
+      ]
+    },
+    {
+      "id": "tc_5",
+      "name": "Candidate 5",
+      "result": "failed",
+      "artifacts": [
+        "artifact_1.png"
+      ]
+    },
+    {
+      "id": "tc_6",
+      "name": "Candidate 6",
+      "result": "passed",
+      "artifacts": [
+        "artifact_1.png"
+      ]
+    },
+    {
+      "id": "tc_7",
+      "name": "Candidate 7",
+      "result": "passed",
+      "artifacts": [
+        "artifact_1.png"
+      ]
+    },
+    {
+      "id": "tc_8",
+      "name": "Candidate 8",
+      "result": "passed",
+      "artifacts": [
+        "artifact_1.png"
+      ]
+    },
+    {
+      "id": "tc_9",
+      "name": "Candidate 9",
+      "result": "passed",
+      "artifacts": [
+        "artifact_1.png"
+      ]
+    },
+    {
+      "id": "tc_10",
+      "name": "Candidate 10",
+      "result": "failed",
+      "artifacts": [
+        "artifact_1.png"
+      ]
+    }
+  ]
+}

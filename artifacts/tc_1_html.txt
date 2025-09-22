@@ -1,0 +1,3 @@
+<html><body><h3>Snapshot for tc_1 — Number puzzle test 1</h3>
+<pre>{'id': 'tc_1', 'name': 'Number puzzle test 1', 'description': 'Auto-generated test 1 for https://play.ezygamers.com/', 'score': 0.679, 'steps': [{'action': 'action', 'name': 'hover_hint'}, {'action': 'click', 'selector': '.cell-2-0'}, {'action': 'action', 'name': 'press_reset'}, {'action': 'action', 'name': 'press_reset'}]}</pre>
+</body></html>

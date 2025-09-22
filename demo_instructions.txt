@@ -1,0 +1,11 @@
+Demo recording suggestions:
+1. Open a terminal and start the backend:
+   uvicorn backend.main:app --reload --port 8000
+2. Open another terminal and start Streamlit:
+   streamlit run streamlit_app.py
+3. In the Streamlit UI:
+   - Click 'Generate Plan' to create candidate tests (20+).
+   - Click 'Run Top 10' to execute and generate report.
+   - Click 'View Report' to open the generated JSON report and inspect artifacts.
+4. Show the report and a sample artifact (simulated screenshot or HTML).
+5. Save the screen recording and upload to GitHub release or share link.

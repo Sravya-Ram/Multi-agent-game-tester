@@ -1,0 +1,3 @@
+<html><body><h3>Snapshot for tc_16 — Number puzzle test 16</h3>
+<pre>{'id': 'tc_16', 'name': 'Number puzzle test 16', 'description': 'Auto-generated test 16 for https://play.ezygamers.com/', 'score': 0.904, 'steps': [{'action': 'action', 'name': 'press_reset'}, {'action': 'action', 'name': 'press_reset'}, {'action': 'action', 'name': 'press_submit'}, {'action': 'action', 'name': 'press_reset'}, {'action': 'input', 'selector': '.cell-3-0', 'value': 7}]}</pre>
+</body></html>

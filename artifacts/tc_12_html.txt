@@ -1,0 +1,3 @@
+<html><body><h3>Snapshot for tc_12 — Number puzzle test 12</h3>
+<pre>{'id': 'tc_12', 'name': 'Number puzzle test 12', 'description': 'Auto-generated test 12 for https://play.ezygamers.com/', 'score': 0.78, 'steps': [{'action': 'action', 'name': 'press_submit'}, {'action': 'action', 'name': 'hover_hint'}, {'action': 'action', 'name': 'press_submit'}, {'action': 'input', 'selector': '.cell-3-0', 'value': 6}, {'action': 'action', 'name': 'press_reset'}, {'action': 'action', 'name': 'press_submit'}]}</pre>
+</body></html>

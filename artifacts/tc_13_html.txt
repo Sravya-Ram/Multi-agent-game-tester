@@ -1,0 +1,3 @@
+<html><body><h3>Snapshot for tc_13 — Number puzzle test 13</h3>
+<pre>{'id': 'tc_13', 'name': 'Number puzzle test 13', 'description': 'Auto-generated test 13 for https://play.ezygamers.com/', 'score': 0.892, 'steps': [{'action': 'action', 'name': 'press_submit'}, {'action': 'input', 'selector': '.cell-1-1', 'value': 4}, {'action': 'input', 'selector': '.cell-1-0', 'value': 9}, {'action': 'input', 'selector': '.cell-2-0', 'value': 7}, {'action': 'input', 'selector': '.cell-4-0', 'value': 5}]}</pre>
+</body></html>
