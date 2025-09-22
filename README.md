@@ -53,8 +53,7 @@ It includes:
 - The `backend/executor.py` contains a simulated runner that records artifacts (screenshots/emulated HTML) if Playwright is not available.
 
 ## Deliverables for evaluation
-- Provide a GitHub repository link (you can upload this project folder as a repo).
-- Record a short demo video (30–90 seconds) showing:
+
   - Starting backend and Streamlit UI
   - Clicking "Generate Plan" to create candidate tests
   - Running execution and opening the produced report (show sample artifacts)
